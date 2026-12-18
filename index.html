@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Record Verification Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="header-bg-left" aria-hidden="true"></div>
+    <div class="header-bg-right" aria-hidden="true"></div>
+
+    <div class="header-inner">
+      <div class="brand-group">
+        <img src="LEFT.png" alt="Brand Logo" class="brand-logo-img brand-logo-desktop" />
+<img src="MINI.png" alt="Brand Logo" class="brand-logo-mobile" />
+        <img src="BESIDE LEFT.png" alt="Brand Logo" class="brand-logo-img" />
+      </div>
+
+      <img src="CENTRE.png" alt="Center Logo" class="header-center-img" />
+
+      <div class="header-controls">
+        <div class="font-controls" role="group" aria-label="Text size controls">
+          <button type="button" id="font-dec" class="ctrl-btn" title="Decrease font size">A<sup>-</sup></button>
+          <button type="button" id="font-reset" class="ctrl-btn active" title="Default font size">A</button>
+          <button type="button" id="font-inc" class="ctrl-btn" title="Increase font size">A<sup>+</sup></button>
+        </div>
+
+        <button type="button" id="theme-toggle" class="theme-btn" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+          </svg>
+        </button>
+
+        <div class="login-dropdown-wrap">
+          <button type="button" id="login-btn" class="login-btn" aria-expanded="false" aria-haspopup="true" aria-label="Login">
+            <svg class="login-mobile-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M10 17l5-5-5-5M15 12H3M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="login-label">Login</span>
+            <svg class="login-chevron" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path d="M5.5 7.5L10 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <ul id="login-menu" class="dropdown-menu dropdown-menu-right" hidden>
+            <li><a href="#registrar-login">Operator Login</a></li>
+            <li><a href="#admin-login">Administrator Login</a></li>
+            <li><a href="#public-login">Public User Login</a></li>
+          </ul>
+        </div>
+
+        <button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Primary Navigation -->
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <ul id="nav-list" class="nav-list">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About Portal</a></li>
+        <li class="has-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false">
+            Act &amp; Guidelines
+            <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path d="M5.5 7.5L10 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <ul class="dropdown-menu" hidden>
+            <li><a href="#act">Registry Framework</a></li>
+            <li><a href="#rules">Model Guidelines</a></li>
+          </ul>
+        </li>
+        <li><a href="#circulars" class="nav-link">Circulars</a></li>
+        <li class="has-dropdown">
+          <button type="button" class="nav-link nav-dropdown-trigger" aria-expanded="false">
+            Forms
+            <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path d="M5.5 7.5L10 12l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <ul class="dropdown-menu" hidden>
+            <li><a href="#form-1">Application Form A</a></li>
+            <li><a href="#form-2">Application Form B</a></li>
+            <li><a href="#form-3">Correction Request</a></li>
+          </ul>
+        </li>
+        <li><a href="#manuals" class="nav-link">Training Manuals</a></li>
+        <li><a href="#verify" class="nav-link is-active">Verify Certificate</a></li>
+        <li><a href="#how-to-apply" class="nav-link">How To Apply</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content Area with Watermark Pattern -->
+  <main class="main-content">
+    <div class="watermark-layer" aria-hidden="true"></div>
+
+    <section class="card-stage" aria-label="Record Verification Details">
+      <div class="verification-card">
+        <table class="record-table">
+          <tbody>
+            <tr>
+              <th scope="row">Registration Number</th>
+              <td>SAMPLE20260000000128</td>
+            </tr>
+            <tr>
+              <th scope="row">NAME</th>
+              <td>ANITA VERMA (SAMPLE)</td>
+            </tr>
+            <tr>
+              <th scope="row">GENDER</th>
+              <td>Female</td>
+            </tr>
+            <tr>
+              <th scope="row">DOD</th>
+              <td>15-08-2026</td>
+            </tr>
+            <tr>
+              <th scope="row">Name Of Mother</th>
+              <td>SUNITA VERMA (SAMPLE)</td>
+            </tr>
+            <tr>
+              <th scope="row">Name Of Father</th>
+              <td>RAJESH VERMA (SAMPLE)</td>
+            </tr>
+            <tr>
+              <th scope="row">Place of Death</th>
+              <td>104 SAMPLE STREET, SECTOR 04, DEMO NAGAR, EXAMPLE DISTRICT, SAMPLE STATE, 100001</td>
+            </tr>
+            <tr>
+              <th scope="row">Registration Date</th>
+              <td>20-08-2026</td>
+            </tr>
+            <tr>
+              <th scope="row">Registration Unit Name</th>
+              <td>DEMO REGISTRATION UNIT SOUTH</td>
+            </tr>
+            <tr>
+              <th scope="row">Registration Unit Code</th>
+              <td>00001</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="stage-divider" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <!-- Generic Partner / Ecosystem Strip (Non-Government) -->
+      <div class="partner-strip" aria-label="Related Portal Services">
+        <a href="#open-data" class="partner-card partner-dark">
+          <span class="partner-accent">open.</span>data
+          <small>Open Public Dataset Platform</small>
+        </a>
+        <a href="#directory" class="partner-card partner-light">
+          <span class="p-blue">portal</span><span class="p-dark">.example</span>
+          <small>Central Service Directory</small>
+        </a>
+        <a href="#helpdesk" class="partner-card partner-dark">
+          <span class="partner-dot">●</span> SERVICE DESK
+        </a>
+        <a href="#standards" class="partner-card partner-light">
+          <strong>QUALITY</strong>
+          <small>VERIFIED STANDARDS</small>
+        </a>
+        <a href="#digital" class="partner-card partner-light">
+          <span class="p-teal">Digital</span> <span class="p-dark">Portal</span>
+          <small>Paperless Workflow</small>
+        </a>
+        <a href="#community" class="partner-card partner-light">
+          <span class="p-blue">my</span><span class="p-orange">PORTAL</span>
+          <small>User Feedback Hub</small>
+        </a>
+        <a href="#reports" class="partner-card partner-light">
+          <span class="p-blue">2026</span>
+          <small>Annual Registry Report</small>
+        </a>
+      </div>
+
+      <!-- Footer Links -->
+      <ul class="footer-links">
+        <li><a href="#website-policy">Website Policy</a></li>
+        <li><a href="#privacy-policy">Mobile App Privacy Policy</a></li>
+        <li><a href="#terms">Terms &amp; Conditions</a></li>
+        <li><a href="#accessibility">Accessibility Statement</a></li>
+        <li><a href="#info-manager">Web Information Manager</a></li>
+      </ul>
+
+      <ul class="footer-links">
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#sitemap">Sitemap</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#services">Services &amp; Policy</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#cancellation">Cancellation Policy</a></li>
+        <li><a href="#grievance">Grievance Management Policy</a></li>
+      </ul>
+
+      <!-- Footer Metadata -->
+      <div class="footer-meta">
+        <p>Last Updated: 30-01-2026 12:16:17</p>
+        <p>Website Developed &amp; Maintained by Sample Registry Portal</p>
+        <p>Department of Digital Records</p>
+        <p class="copyright-line">
+          © 2026 Sample Registry Portal -
+          <span class="clock-icon" aria-hidden="true">🕒</span>
+          <span id="live-clock">Dec 17, 2026, 9:22:00 PM</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
